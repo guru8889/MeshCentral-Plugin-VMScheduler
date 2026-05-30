@@ -1,0 +1,18 @@
+{
+  "name": "VM Scheduler",
+  "shortName": "vmscheduler",
+  "version": "1.0.0",
+  "author": "MeshCentral Plugin",
+  "description": "Booking system for VMs — lets users reserve time slots on specific managed devices.",
+  "hasAdminPanel": true,
+  "homepage": "https://github.com/your-org/MeshCentral-VMScheduler",
+  "changelogUrl": "https://raw.githubusercontent.com/your-org/MeshCentral-VMScheduler/master/changelog.md",
+  "configUrl": "https://raw.githubusercontent.com/your-org/MeshCentral-VMScheduler/master/config.json",
+  "downloadUrl": "https://github.com/your-org/MeshCentral-VMScheduler/archive/master.zip",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/MeshCentral-VMScheduler.git"
+  },
+  "versionHistoryUrl": "https://api.github.com/repos/your-org/MeshCentral-VMScheduler/tags",
+  "meshCentralCompat": ">0.4.3"
+}
